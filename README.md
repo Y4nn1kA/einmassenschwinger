@@ -10,7 +10,7 @@ An interactive dashboard for single-degree-of-freedom vibrations and time integr
 
 ## Wie es entstand
 
-Den Code habe ich mit KI generieren lassen. Die Physik habe ich selbst geprüft: Fünf Aussagen habe ich von Hand nachgerechnet und mit der Anzeige verglichen, dazu ein Beispiel aus der Vorlesung. Dabei habe ich einen Fehler in der Stabilitätsanzeige des Newmark-Verfahrens gefunden, der behoben und mit Tests abgesichert wurde. Rechenwege und Ergebnisse stehen im Prüfprotokoll.
+Den Code habe ich mit KI generieren lassen. Die Physik habe ich selbst geprüft: Fünf Aussagen habe ich von Hand nachgerechnet und mit der Anzeige verglichen, dazu ein Beispiel aus der Vorlesung. Dabei habe ich einen Fehler in der Stabilitätsanzeige des Newmark-Verfahrens gefunden, der behoben und mit Tests abgesichert wurde. Rechenwege und Ergebnisse stehen im [Prüfprotokoll](VERIFICATION.md).
 
 ## Grenzen
 
