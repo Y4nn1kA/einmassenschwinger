@@ -1,10 +1,10 @@
-# Schwingungswarte
+# Einmassenschwinger
 
 Interaktives Dashboard für freie und erzwungene Schwingungen eines Feder-Masse-Dämpfer-Systems mit einem Freiheitsgrad.
 
 An interactive dashboard for single-degree-of-freedom vibrations and time integration.
 
-[Live-Dashboard öffnen](https://y4nn1ka.github.io/schwingungswarte/)
+[Live-Dashboard öffnen](https://y4nn1ka.github.io/einmassenschwinger/)
 
 ![Die Masse wird ausgelenkt. Nach dem Loslassen zeigt der Zeitverlauf das Ausschwingen.](media/masse-ziehen.gif)
 
