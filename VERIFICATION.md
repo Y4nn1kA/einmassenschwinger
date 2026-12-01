@@ -1,6 +1,6 @@
 # Fachliche Prüfung
 
-Für die Ausgangslage gelten (m = 1) kg, (c = 400) N/m und (d = 4) N·s/m.
+Für die Ausgangslage gelten m = 1 kg, c = 400 N/m und d = 4 N·s/m.
 
 | Aussage | Wie geprüft | Ergebnis |
 | --- | --- | --- |
