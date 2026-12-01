@@ -10,9 +10,7 @@ An interactive dashboard for single-degree-of-freedom vibrations and time integr
 
 ## Wie es entstand
 
-Der Code wurde mit KI erstellt. Fünf physikalische Aussagen wurden mit den Formeln aus der Schwingungslehre nachgerechnet und mit der Anzeige verglichen. Rechenwege, Zuordnung und Stabilitätstests stehen im [Prüfprotokoll](VERIFICATION.md).
-
-Im Dashboard steht die Federsteifigkeit als **c**, in der Vorlesung als **k**.
+Den Code habe ich mit KI generieren lassen. Die Physik habe ich selbst geprüft: Fünf Aussagen habe ich von Hand nachgerechnet und mit der Anzeige verglichen, dazu ein Beispiel aus der Vorlesung. Dabei habe ich einen Fehler in der Stabilitätsanzeige des Newmark-Verfahrens gefunden, der behoben und mit Tests abgesichert wurde. Rechenwege und Ergebnisse stehen im Prüfprotokoll.
 
 ## Grenzen
 
