@@ -17,13 +17,3 @@ Die Handrechnungen (Zeilen 1–6) und der Fund des Stabilitätsfehlers stammen v
 Die fünf fachlichen Stichproben wurden in der bereits veröffentlichten Demo abgelesen. Die zugehörigen Kennwertfunktionen wurden beim Stabilitätsfix beibehalten. Die Kraftsumme im Dashboard geht algebraisch auf, weil der Trägheitsterm aus den übrigen Kräften gebildet wird. Für eine unabhängige Prüfung eignet sich der Vergleich des Zeitverlaufs mit einer separaten Lösung der Bewegungsgleichung.
 
 ![Vorlesungsbeispiel mit 100 rad/s und 15,92 Hz im Kennwertfeld.](media/vorlesungsbeispiel.jpg)
-
-## Gefundene Fehler
-
-**Newmark meldete bei großen Zeitschritten fälschlich „unbedingt stabil“.** Die erste Prüfung ergab für $\beta=0{,}27$ und $\gamma=0{,}55$ bei $D=0$ einen Spektralradius von **0,9063** bei $\omega_0h=10$ und **1,0382** bei $\omega_0h=15$. Die alte Suche endete bei 10. Werte über 1 bedeuten, dass ein Anteil der numerischen Lösung je Zeitschritt wächst.
-
-**Korrektur.** Für den ungedämpften linearen Schwinger gilt bei Newmark $\gamma\geq 1/2$ und $\beta\geq\gamma/2$ für unbedingte Stabilität. Im Gegenbeispiel liegt die Grenze bei $1/\sqrt{\gamma/2-\beta}=14{,}1421$. Für das gedämpfte System wird die Grenze aus der zugehörigen Verstärkungsmatrix bestimmt. Für HHT folgt die Aussage aus dem zulässigen Bereich $-1/3\leq\alpha\leq0$ mit $\gamma=1/2-\alpha$ und $\beta=(1-\alpha)^2/4$.
-
-Die Tests lassen sich mit `node --test tests/stability.test.cjs` im Projektordner ausführen. Sie prüfen den ursprünglichen Fehler, drei gedämpfte Newmark-Fälle, den HHT-Bereich und die ungedämpften expliziten Verfahren.
-
-Grundlagen zur Stabilität finden sich in den [ETH-Vorlesungsunterlagen zur Zeitintegration](https://ethz.ch/content/dam/ethz/special-interest/baug/ibk/structural-mechanics-dam/education/femII/2021/Lecture_5_dynamics_part_I.pdf) und im [HHT-Abschnitt des DIANA-Handbuchs](https://manuals.dianafea.com/d100/Theory/node167.html).
